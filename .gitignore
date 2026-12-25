@@ -1,0 +1,13 @@
+# Thư viện cài từ npm
+node_modules/
+
+# Kết quả build
+dist/
+
+# File cấu hình bí mật (nếu sau này có)
+.env
+.env.local
+
+# Log & file hệ thống macOS
+*.log
+.DS_Store
